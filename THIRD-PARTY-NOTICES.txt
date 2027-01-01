@@ -1,0 +1,39 @@
+班级工具箱 v1.2.0 · 第三方组件与数据来源
+================================================
+
+1. Microsoft Edge WebView2 SDK（Microsoft.Web.WebView2 1.0.4402.50）
+------------------------------------------------
+桌面版内嵌了 Microsoft WebView2 SDK 的托管程序集（Core、WinForms）与原生加载器
+WebView2Loader.dll，用于在 Windows 上承载本地看板界面。
+
+WebView2 SDK 的版权归 Microsoft Corporation 所有，使用与再分发受随附的
+Microsoft.Web.WebView2.LICENSE.txt（位于“第三方声明”目录）约束。
+WebView2 Runtime 本身不随本软件分发，通常由 Windows 10/11 预装或单独安装。
+
+2. Open-Meteo 天气与空气质量数据
+------------------------------------------------
+天气实况、5 天预报与空气质量（PM2.5）由 Open-Meteo 提供：
+  https://open-meteo.com/
+  https://open-meteo.com/en/terms
+天气数据采用 CC BY 4.0 许可；API 免费服务适用于非商业用途，并受其服务条款约束。
+本软件不内置任何 API 密钥，也不会把名单、课表或个人身份信息发送给 Open-Meteo；
+联网请求仅包含用于取天气的经纬度坐标。区县 / 城市搜索使用本机内置索引，不产生网络请求。
+
+3. AreaCity 中国省市区县行政区索引
+------------------------------------------------
+本软件内置的省、市、县索引派生自：
+  xiangyuecn/AreaCity-JsSpider-StatsGov
+  https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov
+  数据版本：2025.251231.260403（2026-04-03 发布）
+  仓库许可：MIT（许可全文见 third_party/AreaCity-LICENSE.txt 及发布包的“第三方声明”目录）
+
+本软件只使用其中的行政区代码、名称、层级、拼音和中心点坐标，生成精简索引；
+不包含边界多边形。源数据中台湾省下级行政区缺少中心坐标，未纳入索引，只保留
+台湾省级中心点。该索引仅用于天气位置搜索和最近县匹配，不作为测绘或行政区划的
+权威依据。详见 third_party/AreaCity-NOTICE.txt。
+
+4. 其他说明
+------------------------------------------------
+界面图标、应用图标、页面样式和脚本均为本项目原创实现，没有引入前端框架、
+远程字体、统计 SDK 或广告组件。开发期测试使用的 Playwright 仅用于自动化测试，
+不包含在发布包中。

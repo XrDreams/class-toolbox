@@ -1,0 +1,26 @@
+{
+  "name": "class-toolbox",
+  "version": "1.2.0",
+  "private": true,
+  "description": "为高中教室准备的本地优先桌面看板：高考倒计时、精确到县的天气、课表、顶部课表横条、随机点名、课堂计时与桌面挂件。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/XrDreams/class-toolbox.git"
+  },
+  "homepage": "https://github.com/XrDreams/class-toolbox#readme",
+  "bugs": {
+    "url": "https://github.com/XrDreams/class-toolbox/issues"
+  },
+  "scripts": {
+    "test": "node tests/core.test.js && node tests/regions.test.js",
+    "test:core": "node tests/core.test.js",
+    "test:regions": "node tests/regions.test.js",
+    "test:bar": "node tests/bar-mode.test.mjs",
+    "test:e2e": "node tests/e2e.test.mjs",
+    "build": "powershell -NoProfile -ExecutionPolicy Bypass -File tools/build.ps1"
+  },
+  "devDependencies": {
+    "playwright-core": "1.66.1"
+  }
+}

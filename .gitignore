@@ -1,0 +1,16 @@
+# dependencies
+node_modules/
+
+# generated during build / packaging
+build/
+dist/
+web/
+
+# local test and screenshot output
+tests/.downloads/
+tests/*-report.txt
+screenshots/preview-*.png
+screenshots/e2e-failure.png
+*.log
+Thumbs.db
+.DS_Store

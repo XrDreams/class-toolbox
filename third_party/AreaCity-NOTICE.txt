@@ -1,0 +1,17 @@
+AreaCity-JsSpider-StatsGov data notice
+======================================
+
+Project: https://github.com/xiangyuecn/AreaCity-JsSpider-StatsGov
+Data version used: 2025.251231.260403 (published 2026-04-03)
+License of repository: MIT (see AreaCity-LICENSE.txt)
+
+The project publishes Chinese province / city / county administrative division
+names, pinyin, center coordinates and boundary data collected from public
+sources. This application bundles ONLY a compact derived index of division
+names, hierarchy, pinyin and center point coordinates for province, city and
+county levels. No boundary polygons are included.
+
+The coordinates are used to choose weather coordinates and to label the
+nearest county for device location. They are not an authoritative survey or
+a legal statement of administrative boundaries. For official administrative
+divisions, consult the Ministry of Civil Affairs of the PRC.
